@@ -34,7 +34,7 @@
 |`id`       |`integer`|not null, primary key|
 |`hooper_id`  |`integer`|not null, indexed, foreign key|
 |`arena_id` | `integer`|not null, indexed, foreign key|
-|`date`|      |`datetime`|not null|
+|`date`|      `datetime`|not null|
 |`start_time`|`datetime`|not null|
 |`end_time`|`datetime`|not null|
 |`created_at` 	  |`datetime` |not null|
