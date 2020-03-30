@@ -5,7 +5,7 @@ Ever find yourself in a packed basketball court and waiting for your turn way lo
 # Design Documents - Hoopsbnb
 
 * [MVP List](https://github.com/hjungj21o/FullStack-Project/wiki/Hoopsbnb-MVP-List)
-* [Schema](https://github.com/hjungj21o/hoopsbnb/wiki/Database-Schema)
+* [Database Schema](https://github.com/hjungj21o/hoopsbnb/wiki/Database-Schema)
 * Sample State
 * Frontend routes
 * Backend routes
