@@ -20,7 +20,7 @@
 ### `bookings`
   
 ### `reviews` 
-  * 'GET/api/arena/arenaId/reviews` - Shows all reviews of a selected Arena
+  * `GET/api/arena/arenaId/reviews` - Shows all reviews of a selected Arena
   * `POST/api/arena/arenaId/review` - New review submit
   * `PATCH/api/arena/arenaId/review/reviewId` - Edit selected review
   * `DELETE/api/arena/arenaId/review/reviewId` - Delete review
