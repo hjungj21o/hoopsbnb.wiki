@@ -10,7 +10,6 @@ Hoopsbnb an online marketplace application that lets its users offer and use bas
 
 ### 1. Hosting on Heroku
 
-
 ### 2. Account creation, login, and guest/demo login
  * Users can sign up, log in, and log out. 
  * Demo login will be provided for users to explore all features.
@@ -36,6 +35,6 @@ Hoopsbnb an online marketplace application that lets its users offer and use bas
 
 ### 7. A production README
 
-## 8. BONUS: Messaging
+### 8. BONUS: Messaging
  * Users will be able to message Spots owner and vice versa.
-## 9. BONUS: User/Host Profiles
+### 9. BONUS: User/Host Profiles
