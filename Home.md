@@ -1,4 +1,4 @@
-Welcome to the Hoopsbnb wiki!
+Welcome to the Hoopsbnb wiki! Hoopsbnb is an Airbnb clone.
 
 Ever find yourself in a packed basketball court and waiting for your turn way longer than you are on the court? Gather up your friends and run it back until your legs give out. 'Cause ball is life.
 
