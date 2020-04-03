@@ -16,7 +16,7 @@ Hoopsbnb an online marketplace application that lets its users offer and use bas
  * Demo login will be provided for users to explore all features.
  * Only after login will all features be available (book, list, leave a review)
 
-### 3. Spots/Locations AKA Arenas
+### 3. Spots (Arenas)
  * Each arena will have its own description, reviews, and a Google Maps location.
  * Calendar & time slots for availability.
 
