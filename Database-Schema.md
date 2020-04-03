@@ -50,6 +50,6 @@
 |`author_id`  |`integer`|not null, indexed, foreign key|
 |`arena_id` | `integer`|not null, indexed, foreign key|
 |`rating`   |`integer`|not null|
-|`review`   |`text`   |not null|
+|`review body`   |`text`   |not null|
 |`created_at` 	  |`datetime` |not null|
 |`updated_at`     |`datetime` |not null|
