@@ -24,6 +24,8 @@
 |`owner_id` |`integer`|not null, indexed, foreign key|
 |`description`|`text` |not null|
 |`price` |`integer`   |not null|
+|`lag`|`float`|not null|
+|`long`|`float`|not null|
 |`created_at` 	  |`datetime` |not null|
 |`updated_at`     |`datetime` |not null|
 
