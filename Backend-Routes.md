@@ -18,6 +18,10 @@
   * `DELETE/api/arena/arenaId` - **BONUS** deletes existing arena
 
 ### `bookings`
+  * `GET/api/user/userId/bookings` - shows all bookings for the given user
+  * `GET/api/user/userId/booking/bookingId` - shows a specific booking from the user
+  * `POST/api/user/userId/bookings` - creates a new booking
+  * `DELETE/api/user/userId/bookings/bookingId` - deletes selected booking
   
 ### `reviews` 
   * `GET/api/arena/arenaId/reviews` - Shows all reviews of a selected Arena
