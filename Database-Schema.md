@@ -13,9 +13,7 @@
 |`created_at` 	  |`datetime` |not null|
 |`updated_at`     |`datetime` |not null|
 * guests = `hooper`s
-* hosts = `GM`s
 * `hooper`s can have many reservations
-* `GM`s can have many `spots`
 
 ## `spots` aka Arenas
 |column name|data type|details|
