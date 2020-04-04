@@ -29,3 +29,4 @@
   * `PATCH/api/arena/arenaId/review/reviewId` - Edit selected review
   * `DELETE/api/arena/arenaId/review/reviewId` - Delete review
 
+### `search`
