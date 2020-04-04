@@ -2,6 +2,7 @@
 * Root
   * App
     * NavBar
+      * Search Component
     * Main Components
     * Footer
 
