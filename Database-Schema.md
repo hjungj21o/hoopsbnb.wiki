@@ -21,7 +21,7 @@
 |`id`       |`integer`|not null, primary key|
 |`address`  |`string` |not null, indexed|
 |`city`     |`string` |not null|
-|`owner_id` |`integer`|not null, indexed, foreign key|
+|`gm_id` |`integer`|not null, indexed, foreign key|
 |`description`|`text` |not null|
 |`price` |`integer`   |not null|
 |`lag`|`float`|not null|
