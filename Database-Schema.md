@@ -19,6 +19,7 @@
 |column name|data type|details|
 |-----------|---------|-------|
 |`id`       |`integer`|not null, primary key|
+|`name`|`string`|not null|
 |`address`  |`string` |not null, indexed|
 |`city`     |`string` |not null|
 |`gm_id` |`integer`|not null, indexed, foreign key|
